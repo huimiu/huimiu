@@ -1,8 +1,5 @@
-### Hi there 👋
-<!--
-**huimiu/huimiu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+Hey, I'm Hui 👋
 
-- 🔭 I’m currently working on AI Agent developer tooling.
-- 🌱 I’m currently learning AI Agents.
-- 👯 I’m looking to collaborate on Developer Tooling.
+I'm a software engineer working on cloud and AI developer tools. Outside of work, I like messing around with new tech, DIY projects at home, and whatever random idea I feel like building.
+
+Most of the repos here are small scripts, extensions, and weekend experiments I built for myself.
